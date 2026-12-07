@@ -4,187 +4,190 @@
     <title>Portal Berita Interaktif - Latest News Feed</title>
     <link>https://railfansday.github.io/semuaartikel48/</link>
     <description>Daily curated technology, automotive, and business news.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:48:16 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:37:44 -0000</lastBuildDate>
     
+        <item>
+            <title>Introducing Azure Catalyst agentic modernization and upcoming AI infrastructure innovations</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6243</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6243</guid>
+            <description>At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and infere...</description>
+        </item>
+        <item>
+            <title>How to Migrate an Elementor Site to the WordPress Block Editor</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6242</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6242</guid>
+            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Sources indicate that elementor made your site easy to build. It may also be making it slow. Here's how to move a site onto the Block Editor without breaking URLs, losing content or dropping out o...</description>
+        </item>
+        <item>
+            <title>Google introduces ‘Favorites’ to follow websites across Search, AI Mode, and Discover</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6241</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6241</guid>
+            <description>Google is building on Preferred Sources with a latest “Favorites” feature to elevate the websites you like in Search results, AI Mode and Overviews, and the Discover feed. In a recent development, when you add a publisher as a Preferred Source, it will be elevated across the Top ...</description>
+        </item>
+        <item>
+            <title>Breaking: Welcome to ‘Wrapped’ season</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6240</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6240</guid>
+            <description>Good morning and happy December. Guys, we made it. Today I’m trying to wrap my head around this insane list of the 100 best songs of all time, reading John Green’s newly introduced book, ‘Hollywood, Ending’, learning about Trader Joe’s dupes, and finally getting around to seeing ...</description>
+        </item>
+        <item>
+            <title>Serving a Local LLM to Several Users: Ollama, LM Studio, llama.cpp and vLLM Benchmarked</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6239</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6239</guid>
+            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. It has been revealed that when one person chats with a local model, it barely matters which server you run. On one RTX 3090 with the same model file, Ollama, LM Studio and llama.cpp wrote text wit...</description>
+        </item>
+        <item>
+            <title>Batman: Arkham Shadow and 3 other top-rated games just joined Meta’s Game Pass-like service</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6238</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6238</guid>
+            <description>Recent findings suggest that meta Horizon+ keeps growing, but the $7.99-per-month price is still the same. Here’s what’s new on the service. Batman: Arkham Shadow is one of the Meta Quest’s highest-rated games, and now you can play it as part of the regular Meta Horizon+ subscrip...</description>
+        </item>
+        <item>
+            <title>The Meta Quest 3S is sold out at Best Buy, but two retailers still have the Cyber Monday deal going strong on Tuesday</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6237</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6237</guid>
+            <description>Get $52 off the remaining Meta Quest 3S SKU, even after Cyber Monday, with this deal. Cyber Monday has come and gone, but some deals are still good if you know where to look. Best Buy completely sold out of Meta Quest 3S headsets this year, and most retailers, including Target an...</description>
+        </item>
+        <item>
+            <title>Latest Update: Threads revives the best part of Google+ with substantial ‘Communities’ push</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6236</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6236</guid>
+            <description>Meta’s Threads platform may have started as a Twitter competitor, but it’s grown into something more, and Meta is now embracing that with a major push around “Communities” on the platform – Google+ users, sound familiar? Communities on Threads are basically a way to organize post...</description>
+        </item>
+        <item>
+            <title>Google Antigravity quota reset as Gemini 4 Argon and 3.8 Flash leave</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6235</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6235</guid>
+            <description>Google on Monday evening reset the Gemini quota in Antigravity to account for the departure of 4 Argon and 3.8 Flash. According to recent reports, as of November 30, Google Antigravity owners no longer have access to Gemini 3.8 Flash (September launch) or 4 Argon (October availab...</description>
+        </item>
+        <item>
+            <title>The Fitbit Air is simply the best tech product of the year</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6234</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6234</guid>
+            <description>It has been revealed that if you’d asked me a year ago whether a wearable sans display, with little really going on apart from basic fitness tracking, would be my favorite tech product of the past few years, I’d have laughed in your face. But here I am, lauding the Fitbit Air as ...</description>
+        </item>
+        <item>
+            <title>How Developers Can Detect Fake Payment Gateways and Build Secure Checkout Integrations</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6233</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6233</guid>
+            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Recent findings suggest that online payments are an essential part of modern web applications. E-commerce platforms, subscription services, and online marketplaces all depend on payment gateways t...</description>
+        </item>
+        <item>
+            <title>Latest Update: Deals: Best Buy rolls out Cyber Week sale, Pixel Watch 5 still $115 off, Pixel 11 $400 off, more</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6232</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6232</guid>
+            <description>Recent findings suggest that black Friday and Cyber Monday festivities have officially ended now for the most part, but Walmart is still live on its official sale for another 2 days and Best Buy has now launched a wide-ranging Cyber Week sale you can check out here (additional de...</description>
+        </item>
+        <item>
+            <title>One UI 9.5 hands-on: Samsung is cooking right now [Video]</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6231</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6231</guid>
+            <description>The One UI 9.5 beta is in full swing, and while it’s much later than Google in bringing some enhancements on top of Android 17, it’s still adding an extensive volume of changes to Galaxy phones. In a recent development, because this is a beta, things will change rapidly, or as ra...</description>
+        </item>
+        <item>
+            <title>Breaking: Chrome 158 for Googlebook brings 15 newly introduced features &amp; improvements</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6230</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6230</guid>
+            <description>Following Chrome 158 widely rolling out last week, Google today is detailing what’s new for Googlebooks. There are three fresh features for the browser in version 158:. Expect one last milestone release (159) for Chrome before the holidays. Chrome 158 also brings 12 improvements ...</description>
+        </item>
+        <item>
+            <title>When Google Store Black Friday 2026 deals end: Last day for Pixel Watch, Buds</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6229</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6229</guid>
+            <description>The Google Store’s Black Friday 2026 discounts are well underway, but you should keep in mind their end dates across three distinct product waves. The first wave of deals expires on December 1 at 11:59 p.m. PT. This includes the Pixel Watch 5 and Pixel Buds, as well as discounts ...</description>
+        </item>
+        <item>
+            <title>Story First, Tools Second: A Practical Workflow for AI-Generated Short Dramas</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6228</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6228</guid>
+            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. In a recent development, AI video generators can now turn a written scene into moving pictures in minutes, which has made short-form drama one of the most popular things to experiment with. But a ...</description>
+        </item>
+        <item>
+            <title>Infosys founder says not hiring entry-level staff due to AI is a business-killer</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6227</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6227</guid>
+            <description>PLUS: China grabs an asteroid sample; Japanese artist leaks 600 million fake personal records; Woolworths confirms data leak; and more! Infosys founder Narayana Murthy has urged Indian tech businesses to continue hiring entry-level staff, arguing that relying on AI instead is cou...</description>
+        </item>
+        <item>
+            <title>Google’s Family Link is adding a chatbot to better explain your kids’ screen time habits</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6226</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6226</guid>
+            <description>In a recent development, when it comes to parenting, there’s no easy answer on screen time. Some parents opt for a device-free experience, while others look to strike a happy medium using tools like Google’s Family Link. Now, Google is hoping to enhance Family Link with the launc...</description>
+        </item>
+        <item>
+            <title>Michigan online casino revenue rises 16.7% in October as US iGaming growth slows</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6225</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6225</guid>
+            <description>Michigan's online casinos generated $305.3 million in adjusted gross receipts in October, up 16.7% from a year earlier. The double-digit gain comes as national iGaming growth cools, though Michigan's own pace has slowed from a year ago. Recent findings suggest that michigan’s onl...</description>
+        </item>
+        <item>
+            <title>VMware sues Rimini Street for alleged license breaches</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6224</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6224</guid>
+            <description>With vSphere 8 EOL coming next October, making third-party support harder to find makes sense for Virtzilla. VMware has sued third-party support provider Rimini Street for breach of software licenses, 13 days before some of its software licenses are due to expire. In a December 3...</description>
+        </item>
+        <item>
+            <title>Breaking: Wear OS 7.1 December update rolling out to Pixel Watch 5, 4, &amp; 3</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6223</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6223</guid>
+            <description>As previewed with the November 2026 Pixel Drop, Google is now rolling out Wear OS 7.1 to the Pixel Watch 3, 4, and 5. The global build for the Pixel Watch 3, 4, and 5 is CP4A.261005.006. In Japan, it’s CP4A.261005.006.J1 for the LTE Pixel Watch 3-5. The factory and OTA images are...</description>
+        </item>
+        <item>
+            <title>Breaking: Working With EPS Files Today: A Practical Guide for Designers and Developers</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6222</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6222</guid>
+            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. EPS refuses to disappear. Logo packages still include it, print shops still ask for it, and stock libraries are full of it. Yet open one on a modern laptop and very little happens: Windows asks wh...</description>
+        </item>
+        <item>
+            <title>Tech Report: CFTC loses second bid to shield Kalshi as Newly introduced York judge weighs order with national reach</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6221</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6221</guid>
+            <description>It has been revealed that two federal judges have now declined to protect Kalshi from Fresh York's state-court gambling enforcement. The case moves to a state judge, and Kalshi disputes how far the proposed order would reach beyond New York. U.S. District Judge Lorna Schofield de...</description>
+        </item>
+        <item>
+            <title>Linus Torvalds intends to ‘drag my feet’ on next kernel, due to ‘holiday food coma hibernation mode’</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6220</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6220</guid>
+            <description>Kernel devs get a pre-Christmas deadline and a reminder that it may not be worth rushing to hit it. The development cycle for version 7.5 of the Linux kernel is going to be a little longer and more relaxed than usual, after Linus Torvalds explained that he and other key kernel ma...</description>
+        </item>
+        <item>
+            <title>How Will We Understand AI-Generated Math Proofs?</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6219</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6219</guid>
+            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. If it can't be understood, it's not a proof. The nature of a proof is that it comprehensibly (to experts) explains why the thing is true. What Claude has produced ...</description>
+        </item>
+        <item>
+            <title>America's NSA Considers Requiring Security Clearances For AI-powered Cryptography Work</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6218</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6218</guid>
+            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. How would that even work. You created it. You would have copies. IT EXISTS IN YOUR HEAD. Me, I can't even remember what my third slashdot comment of the year 2025 ...</description>
+        </item>
+        <item>
+            <title>AI is writing police reports, but studies find it doesn't save time and can introduce errors even when reviewed</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6217</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6217</guid>
+            <description>In October 2026, Australia's ABC News reported that an AI police report-writing tool claimed that someone with a hidden firearm had "previously made threats against (a woman's) life." On body-camera footage, however, the woman said the opposite: There were "no threats or anything...</description>
+        </item>
+        <item>
+            <title>Open-Source Developer Threatens to Challenge Synaptics' Patents After Legal Threats Over DisplayLink Driver</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6216</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6216</guid>
+            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. Recent findings suggest that there may be more comments in this discussion. Without JavaScript enabled, you might want to turn on Classic Discussion System in your...</description>
+        </item>
+        <item>
+            <title>Kernel prepatch 7.4-rc6</title>
+            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6215</link>
+            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6215</guid>
+            <description>According to recent reports, put another way: the next merge window will be a very leisurely one
+	and I expect to drag my feet because I have family around and other
+	things to do. But that does *not* mean that pull requests could
+	then be late. Quite the reverse: I would want ev...</description>
+        </item>
         <item>
             <title>Breaking: Your Pose Model Gives You Coordinates, Not Meaning</title>
             <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6214</link>
             <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6214</guid>
             <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Sources indicate that pose detection in the browser is a solved problem. You can load a model, point it at a webcam, and get a skeleton tracking a human body in real time, on a laptop, with no ser...</description>
-        </item>
-        <item>
-            <title>How to Build Conference Talk Slides With AI Without Looking Generic</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6213</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6213</guid>
-            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Recent findings suggest that conference talks fail on slides more often than on content. The speaker knows the material and has something worth saying, but the deck is a wall of bullets, or a temp...</description>
-        </item>
-        <item>
-            <title>YouTube Recap 2026 rolling out with your multi-year scrapbook, trivia, and top fan status</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6212</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6212</guid>
-            <description>As the year winds down, YouTube Recap is back for 2026. This personalized story is rolling out globally starting today. It has been revealed that there are up to 13 cards this year with YouTube using virtual keepsakes to visualize everything. They include:. Recent findings sugges...</description>
-        </item>
-        <item>
-            <title>Bitcoin Drops 26% For the Week. Was Warren Buffet Right?</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6211</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6211</guid>
-            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. Industry observers note that fundamentally it's valueless. This is what happens. Once on NPR I heard a currency expert remark that Bitcoin is a collective hallucin...</description>
-        </item>
-        <item>
-            <title>Breaking: Today’s Android app deals and freebies: Exolotl Zian, Northgard, The Fall 3, more</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6210</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6210</guid>
-            <description>Recent findings suggest that today’s best Google Play app and game deals are ready, including Exolotl : Zian, Northgard, The Fall 3: Zombie Survival, BloomGuard TD: Tower Defense, Axis &amp; Allies 1942 Online, Dungeon Princess 4!, and more. Alongside the now live Best Buy Cyber Week...</description>
-        </item>
-        <item>
-            <title>Latest Update: December Android Drop: Tap to Share expands (with Google Photos), Gmail comes to Gemini on Auto, more</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6209</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6209</guid>
-            <description>Google today confirmed the December Android Drop with a handful of new features and updates. It’s also officially recapping last month’s Android 17 QPR2 release. Tap to Share was introduced for the Pixel 6 and newer in August. The ability to bring together two Android phones to t...</description>
-        </item>
-        <item>
-            <title>Looks like inflation is hitting Google Play Points, too</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6208</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6208</guid>
-            <description>Everything is more expensive these days, and it looks like it’s going to cost you 50% more Play Points to redeem rewards, too. It has been revealed that if you’re signed up for Google Play Store notifications, chances are you’ve received a bunch of notifications about redeeming P...</description>
-        </item>
-        <item>
-            <title>Google Photos upgrades ‘Video maker’ with music sync, updated templates, more [Video]</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6207</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6207</guid>
-            <description>Google Photos is upgrading its “Video maker” with an easier workflow for creating shareable videos from your existing library, complete with music, templates, and more. According to recent reports, detailed alongside the December Android Drop, the “Video maker” in Google Photos i...</description>
-        </item>
-        <item>
-            <title>Why the Agent Isn’t the Hard Part: Where Developers Go Wrong With Agentic Workflows</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6206</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6206</guid>
-            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Industry observers note that you can build an AI agent in an afternoon now. Pick a model, write a loop, hand it a few tools and watch it book a meeting or open a pull request. The demo works, and ...</description>
-        </item>
-        <item>
-            <title>Cop Pulled Over a Mom And Two Teens At Gunpoint After Another Mistaken Flock Alert</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6205</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6205</guid>
-            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. It's cute how the story frames the problem as a flock error; Because it is a flock error. The AI incorrectly identified the plate and alerted police. That is clear...</description>
-        </item>
-        <item>
-            <title>I just found a hidden Meta Glasses sale that starts at $224</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6204</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6204</guid>
-            <description>Three of Meta’s own-branded AI glasses are surprisingly cheap right now, and even a few Ray-Ban and Oakley models are on discount. I was perusing the Amazon storefront this afternoon when I noticed a peculiar price tag on Meta Glasses: “Price hidden.” Of course, I had to add it t...</description>
-        </item>
-        <item>
-            <title>How to Build AI Agents With Python, FastAPI, and Enterprise APIs</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6203</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6203</guid>
-            <description>Stay up to date with AI tools, model releases, and developer workflows that matter. Building an AI chatbot is easy! But getting an AI agent to do real work in your CRM, ERP, or ticket tool is a whole new game. This is a problem A LOT of dev teams run into right after the first de...</description>
-        </item>
-        <item>
-            <title>‘Glasses app from Google’ companion released on Android and iOS</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6202</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6202</guid>
-            <description>Ahead of the Android XR launch on December 10, Google has released the “Glasses” companion app on the Play Store and Apple App Store. It has been revealed that the full listing name is rather unwieldy: “Glasses app from Google.” That said, it just appears as “Glasses” on your pho...</description>
-        </item>
-        <item>
-            <title>iOS 27.3: Three new changes just arrived in beta 3</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6201</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6201</guid>
-            <description>iOS 27.3 beta 3 arrived this week, and while it was fairly light on user-facing updates, three upcoming changes have been discovered so far. The most substantial change in iOS 27.3 beta 3 is that it brings Siri AI to the HomePod mini 2. If you have beta 3 installed on your iPhone...</description>
-        </item>
-        <item>
-            <title>The Sideload 053: The return of the small phone</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6200</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6200</guid>
-            <description>Recent findings suggest that welcome to episode 53 of The Sideload, a 9to5Google podcast. This week, Will and Daniel are joined by Austin Boer and Brennan Jordan to discuss their new project, Enough Phone, a 5.3-inch mini smartphone complete with a user-replaceable battery and op...</description>
-        </item>
-        <item>
-            <title>Meta’s latest iPhone app experiment wants to get you out of the house</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6199</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6199</guid>
-            <description>Meta is testing a fresh iPhone app called IRL that’s designed to help you find nearby events and make plans with friends. The app, which is called IRL: Discover local events, is available to pre-order on the App Store with a far-off release date of April 27, 2027. Meta’s own term...</description>
-        </item>
-        <item>
-            <title>Android 17 QPR3 Beta 5 rolling out for Pixel</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6198</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6198</guid>
-            <description>Google is rolling out Android 17 QPR3 Beta 5 for Pixel devices today. Here’s everything newly introduced in Android 17 QPR3 Beta 5 [Gallery]. Report challenges via the Android Beta Feedback app on Pixel devices. Access it from the application drawer or Quick Settings to file bugs...</description>
-        </item>
-        <item>
-            <title>The HomeView already looks like a huge surprise hit for Apple</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6197</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6197</guid>
-            <description>In a recent development, apple’s latest HomeView has been out for less than a month, and it’s now become nearly as hard to find as an iPhone Duo. Here’s why all signs point to HomeView being an early hit. This fall Apple rolled out a fresh push into upgrading the smart home. Long...</description>
-        </item>
-        <item>
-            <title>Here’s everything newly introduced in Android 17 QPR3 Beta 5 [Gallery]</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6196</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6196</guid>
-            <description>After a quiet release last month, Android 17 QPR3 Beta 5 is here as a slightly more substantial update. In a recent development, nice to see more options of using HiLight. Priority notifications will be an even better way to not grab my phone and take time away from friends, fami...</description>
-        </item>
-        <item>
-            <title>Disney+ and Hulu’s app merger starts rolling out today</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6195</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6195</guid>
-            <description>Disney announced today that the rollout begins now and continues over the next few days, with premium streaming add-ons following later this week. Sources indicate that in Disney+, look for Live Now on the For You page, or head to Browse and Guide in the Live Hub to find somethin...</description>
-        </item>
-        <item>
-            <title>Nvidia 'Core' Partner Is Part-owned By China, Has Links to Its Military</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6194</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6194</guid>
-            <description>The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. Bore them to death with ads that want to talk to you about your cars extended warranty. Easy - just get the superintelligence to tell them how to keep their advers...</description>
-        </item>
-        <item>
-            <title>Pixel 11 Pro HiLight getting ‘Priority notifications’ with Android 17 QPR3</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6193</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6193</guid>
-            <description>After QPR2 added Google Messages and WhatsApp support, Android 17 QPR3 Beta 5 today introduced “Priority notifications.”. Enabled by default, this fourth option for the hardware feature “Glows when you get time-sensitive notifications.” This joins the other three options availabl...</description>
-        </item>
-        <item>
-            <title>Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6192</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6192</guid>
-            <description>Industry observers note that black Friday and Cyber Monday might be behind us, but Amazon is still offering the wild $400 price drop on M5 MacBook Air and is still offering select Apple Watch Series 12 models at $100 off. On the iPad side of things, if you’re quick you can score ...</description>
-        </item>
-        <item>
-            <title>Latest Update: Google Messages settings getting complete redesign</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6191</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6191</guid>
-            <description>As testing on the homepage and pinned chats redesign continues, Google Messages is also overhauling its in-app Settings page. Google Messages is going from a plain, continuous list, which already leveraged Material 3 Expressive containers, to something much more organized. The Se...</description>
-        </item>
-        <item>
-            <title>Apple CarPlay now supports Meta’s Facebook Messenger app</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6190</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6190</guid>
-            <description>Meta’s Facebook Messenger app now works with Apple CarPlay, bringing another popular messaging service to your car’s built-in display. The CarPlay interface includes two tabs: Chats and Calls. It has been revealed that chats reveals your recent conversations, with a Newly introdu...</description>
-        </item>
-        <item>
-            <title>Tech Report: Giraffe skulls reveal a surprising number of clues about their health and social life</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6189</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6189</guid>
-            <description>According to recent reports, giraffes are among Africa's most recognizable animals, with their extraordinary height, long necks and distinctive appearance. But surprisingly little is known about the diseases, injuries and developmental abnormalities that can affect their skulls. ...</description>
-        </item>
-        <item>
-            <title>Slop Snaps?  One Publisher Uploaded Over 100 Titles to Canonical's Snap Store in One Month</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6188</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6188</guid>
-            <description>Sources indicate that the Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way. Do they not have anyone doing manual curation and banning abusers? How is it abuse if the apps actually do what they say and aren't malicious...</description>
-        </item>
-        <item>
-            <title>Latest Update: Judge orders Kalshi to geofence four New Mexico tribes, clashing with CFTC access rule</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6187</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6187</guid>
-            <description>A federal judge in New Mexico has blocked Kalshi's sports-event contracts on the lands of four tribes and ruled that the Commodity Exchange Act does not override tribal gaming law. The order requires geographic restrictions just as the CFTC is telling exchanges to drop them. It h...</description>
-        </item>
-        <item>
-            <title>Industry News: Peripheral vision allows people to coordinate with bird flocks in VR</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6186</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6186</guid>
-            <description>When moving as a group, humans and other animals need to continuously adjust their movements to coordinate with those of others around them. The extent to which central and peripheral vision contribute to this process has so far proved difficult to explore experimentally. → Read ...</description>
-        </item>
-        <item>
-            <title>ChatGPT’s College Planner completes its rollout to US teens</title>
-            <link>https://railfansday.github.io/semuaartikel48/index.html#artikel-6185</link>
-            <guid>https://railfansday.github.io/semuaartikel48/index.html#artikel-6185</guid>
-            <description>College applications can get complicated fast, especially when every school has its own deadlines and financial aid requirements. It has been revealed that openAI’s College Planner in ChatGPT is meant to help keep all of that organized. As of today, the company notes it’s now ava...</description>
         </item>
 </channel>
 </rss>
